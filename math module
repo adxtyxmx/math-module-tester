@@ -1,0 +1,57 @@
+import math 
+
+print("Welcome to the Mathematics Module Test!")
+print("Choose an operation:")
+print("1. Square Root")
+print("2. Power")
+print("3. Absolute Value")
+print("4. Remainder")
+print("5. GCD")
+print("6. LCM")
+
+
+choice=input("Enter your choice (1-6):")
+
+
+
+# Ask only for inputs after the user chooses the operation.
+
+if choice == '1':
+    sqrtt = int(input("Enter a number for square root: "))
+    number = math.sqrt(sqrtt)
+    print(f"The square root of {sqrtt} is {number}.")
+
+elif choice == '2':
+    sqrtt = int(input("Enter the base number: "))
+    pwr = int(input("Enter the power: "))
+    number = math.pow(sqrtt, pwr)
+    print(f"{sqrtt} raised to the power of {pwr} is {number}.")
+
+elif choice == '3':
+    abss = int(input("Enter a number for absolute value: "))
+    number = math.fabs(abss)
+    print(f"The absolute value of {abss} is {number}.")
+
+elif choice == '4':
+    rmndr = int(input("Enter the dividend: "))
+    divisor = int(input("Enter the divisor: "))
+    number = rmndr % divisor
+    print(f"The remainder of {rmndr} divided by {divisor} is {number}.")
+
+elif choice == '5':
+    gcdd = int(input("Enter the first number for GCD: "))
+    gcdd2 = int(input("Enter the second number for GCD: "))
+    number = math.gcd(gcdd, gcdd2)
+    print(f"The GCD of {gcdd} and {gcdd2} is {number}.")
+
+elif choice == '6':
+    lcmm = int(input("Enter the first number for LCM: "))
+    lcmm2 = int(input("Enter the second number for LCM: "))
+    try:
+        number = math.lcm(lcmm, lcmm2)
+    except AttributeError:
+        number = abs(lcmm * lcmm2) // math.gcd(lcmm, lcmm2)
+    print(f"The LCM of {lcmm} and {lcmm2} is {number}.")
+
+else:
+    print("Invalid choice. Please select a number between 1 and 6.")

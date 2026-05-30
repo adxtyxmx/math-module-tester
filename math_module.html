@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Math Module Web App</title>
+  <link rel="stylesheet" href="math_module.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Math Module</h1>
+    <p>Select an operation and enter the values required for that calculation.</p>
+
+    <div class="card">
+      <label for="operation">Choose operation</label>
+      <select id="operation">
+        <option value="">-- Select --</option>
+        <option value="sqrt">Square Root</option>
+        <option value="power">Power</option>
+        <option value="abs">Absolute Value</option>
+        <option value="remainder">Remainder</option>
+        <option value="gcd">GCD</option>
+        <option value="lcm">LCM</option>
+      </select>
+
+      <div id="inputs"></div>
+
+      <div class="button-row">
+        <button id="computeBtn" disabled>Compute</button>
+        <button id="resetBtn" type="button">Reset</button>
+      </div>
+
+      <div id="message" class="message">Choose an operation to begin.</div>
+    </div>
+  </main>
+
+  <script src="math_module.js"></script>
+</body>
+</html>
